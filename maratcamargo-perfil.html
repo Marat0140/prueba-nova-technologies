@@ -1,0 +1,84 @@
+
+<html>
+    <head>
+        <title>Nova Technologies</title>
+        <link rel="stylesheet" href="./">
+    </head>
+    <body>
+        <nav><h1>Nova Technologies</h1>
+        <ul>
+            <li>
+                 <a href="index-sesioniniciada.html" id="home"> Inicio </a></li>
+            <li>
+                 <a href="productos.html" id="productos"> Productos </a></li>
+            <li>
+                 <a href="contacto.html" id="contacto"> Contanos </a></li>
+        </ul>
+        </nav>
+
+        <aside>
+            <h2>Marat Camargo</h2>
+            <ul>
+                <li>Certificación en reparación de consolas y controles por IBM</li>
+                <li>Certificación en mantenimiento de consolas por el Sena</li>
+            </ul>
+        </aside>
+        
+        <button id="btnAgendar">Agendar cita</button>
+
+<div id="formulario" style="display:none; margin-top:20px;">
+    <h3>Agendar cita</h3>
+
+    <label>Nombre completo</label><br>
+    <input type="text" id="nombre"><br><br>
+
+    <label>Dirección</label><br>
+    <input type="text" id="direccion"><br><br>
+
+    <label>Teléfono</label><br>
+    <input type="tel" id="telefono"><br><br>
+
+    <label>Servicio</label><br>
+    <select id="servicio">
+        <option value="">Seleccione</option>
+        <option>Reparación</option>
+        <option>Mantenimiento</option>
+    </select><br><br>
+
+    <label>Dispositivo</label><br>
+    <select id="tipo">
+        <option value="">Seleccione</option>
+        <option>Consola</option>
+        <option>Control</option>
+    </select><br><br>
+
+    <label>Nombre del dispositivo</label><br>
+    <input type="text" id="dispositivo" placeholder="Ej: PS5, Xbox Series X, DualSense"><br><br>
+
+    <label>Describa el problema</label><br>
+    <textarea id="problema" rows="4"></textarea><br><br>
+
+    <label>Fecha</label><br>
+    <input type="date" id="fecha"><br><br>
+
+    <label>Hora</label><br>
+<input type="time" id="hora"><br><br>
+
+<label>
+    <input type="checkbox" id="recogida">
+    Solicitar recogida a domicilio
+</label>
+
+<br><br>
+
+<p><strong>Precio estimado:</strong> <span id="precio">$0</span></p>
+
+    <button id="confirmar">Confirmar cita</button>
+
+    <p id="mensaje"></p>
+</div>
+
+<script src="agenda.js"></script>
+
+    </body>
+</html>
